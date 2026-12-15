@@ -1,8 +1,8 @@
 ---
 title: EchoLens
 emoji: 👁️
-colorFrom: pink
-colorTo: red
+colorFrom: red
+colorTo: pink
 sdk: gradio
 sdk_version: 6.22.0
 app_file: src/app/app.py
@@ -46,7 +46,7 @@ Point a camera at any scene — EchoLens captures live video frames, generates n
   - **Custom CNN–LSTM / Attention Model**: ResNet50 (or InceptionV3) encoder paired with an `LSTMDecoder` or Bahdanau `AttentionDecoder` trained on Flickr8k.
 - **Smart Frame Gating**: Processes a frame only when the mean absolute pixel difference exceeds `frame_diff_threshold` (`30.0`) or `frame_capture_interval_seconds` (`1.0s`) has elapsed.
 - **Resilient TTS with Cooldown**: Uses `edge-tts` (`en-US-AriaNeural`) for natural neural speech and automatically falls back to offline `pyttsx3` if `edge-tts` is unavailable, while suppressing repeated captions within `tts_cooldown_seconds` (`5.0s`).
-- **Clean UI Theme**: White & velvet-wine (`#5B1A2E`) Gradio theme (`echolens_theme`).
+- **Clean UI Theme**: Crisp Slate, White & Rich Burgundy (`#7C1D35`) full-width Gradio theme (`echolens_theme`).
 
 ---
 
@@ -86,7 +86,7 @@ EchoLense/
 │   │   ├── app.py                      # Main Blocks app & navigation
 │   │   ├── landing.py                  # Landing page ("Try It Out" CTA)
 │   │   ├── transcriber.py              # Live webcam stream -> caption -> TTS page
-│   │   └── theme.py                    # Shared white + velvet-wine theme (echolens_theme)
+│   │   └── theme.py                    # Shared Slate & Burgundy theme (echolens_theme)
 │   ├── model/                          # Custom PyTorch architecture
 │   │   ├── encoder.py                  # CNNEncoder (ResNet50 / InceptionV3 + projection)
 │   │   ├── decoder.py                  # LSTMDecoder & Bahdanau AttentionDecoder
